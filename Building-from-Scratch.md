@@ -84,4 +84,4 @@ This guide walks you through the steps to set up a template-generated instance o
 
 ## Sample Code
 
-To see the sample application at this stage, go to [https://github.com/RepoCamp/duke2018/tree/walkthrough](https://github.com/RepoCamp/duke2018/tree/walkthrough)
+To see the sample application at this stage, go to https://github.com/RepoCamp/berlin2018/tree/walkthrough
