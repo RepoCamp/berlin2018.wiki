@@ -37,7 +37,7 @@ This guide walks you through the steps to set a VM with all the necessary [Hyrax
 ## Connect to the VM
 * Verify that you have the correct version of the VM running  
 `vagrant box list`
-  >This should show **camper (virtualbox, 7.0)**.  If you don't see this version listed, try
+  >This should show **camper (virtualbox, 7.1)**.  If you don't see this version listed, try
   >`vagrant destroy && vagrant box remove camper --all`,
   >then run `vagrant up` again.
 * Connect to the VM by typing  
@@ -60,14 +60,14 @@ This guide walks you through the steps to set a VM with all the necessary [Hyrax
   * Add the e-mail associated with your GitHub account  
   `git config --global user.email "snacks@curationexperts.com"`
 
-## *[OPTIONAL]* Allocate more memory to your Virtual machine
-The current `Vagrantfile` allocates 2.0Gb RAM to your VM.  If you system has more available RAM, you may want to increase this allocation
+## *[OPTIONAL]* Adjust the memory allocation for your Virtual machine
+The current `Vagrantfile` allocates 4.0Gb RAM to your VM.  If you system has more or less available RAM, you may want to increase or decrease this allocation
 * If you're at a prompt like **vagrant@camper:~$**, exit to your host system  
 `exit`
 * Stop your VM by running  
 `vagrant halt`
 * Edit your `Vagrantfile` and edit the line that says  
-  `    vb.customize ["modifyvm", :id, "--memory", "2048"]`  
-  Change this to 4096 or more, but leave at least 2.0Gb for your host system.
+  `    vb.customize ["modifyvm", :id, "--memory", "4096"]`  
+  Change this to 8192, 2048 or another allocation appropriate to your laptop.
 * Re-start the VM by typing  
 `vagrant up`
