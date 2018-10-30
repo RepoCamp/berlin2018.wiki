@@ -1,12 +1,10 @@
 ## Location
-* ROOM: Room 217 in the [Perkins Library](http://maps.duke.edu/map/?id=21&mrkIid=15303#!m/15303).
-* CAMPUS MAP: [Google Map](https://goo.gl/maps/U6UdwNqBozr) and [Campus Map](http://maps.duke.edu/map/?id=21)  
-* DINING OPTIONS: [Duke Dining](https://studentaffairs.duke.edu/dining/locations/west-campus)
-* WIFI SSID: DukeVisitor | Eudroam
+* ROOM: Room K1, 3rd Floor, [Staatsbibliothek zu Berlin, Haus Potsdamer Straße](https://staatsbibliothek-berlin.de/en/locations/sites/).  
+* WIFI SSID: TBD
 
 ## Schedule
-  * Camp will be held 9:00am - 4:30pm Monday through Thursday
-  * Camp facilitators will hold office hours from 8:00am-9:00am Tuesday, Wednesday, and Thursday before class
+  * Camp will be held 9:00am - 5:00pm Monday through Thursday
+  * Camp facilitators will hold office hours from 8:30am-9:00am Tuesday, Wednesday, and Thursday before class
 
 ## Connect
   * Samvera Slack #repo-camp channel: https://samvera.slack.com/messages/repo-camp
@@ -25,4 +23,3 @@ Please bring the following items with you to the classroom
 * If you have never used Ruby, visit http://tryruby.org for an interactive tutorial.
 
 **NOTE:** We’ll also have plenty of time in class to help get you setup.  If you run into any problems, we’ll be there to help .  
-
