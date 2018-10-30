@@ -14,7 +14,7 @@ This guide assumes you are starting with a template-generated instance of Hyrax.
   `vagrant ssh`     
   `cd /vagrant`
 * Clone this repository and check out the lesson:  
-  `git clone -b walkthrough https://github.com/RepoCamp/berlin2018.git && cd berlin2018`
+  `git clone -b test_setup https://github.com/RepoCamp/berlin2018.git && cd berlin2018`
 * Update dependencies:  
   `bundle install`
 * Run migrations:  
