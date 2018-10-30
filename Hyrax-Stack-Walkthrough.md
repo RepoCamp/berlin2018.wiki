@@ -14,7 +14,7 @@ This guide assumes you are starting with a template-generated instance of Hyrax.
   `vagrant ssh`     
   `cd /vagrant`
 * Clone this repository and check out the lesson:  
-  `git clone -b walkthrough https://github.com/RepoCamp/duke2018.git && cd duke2018`
+  `git clone -b walkthrough https://github.com/RepoCamp/berlin2018.git && cd berlin2018`
 * Update dependencies:  
   `bundle install`
 * Run migrations:  
@@ -22,10 +22,10 @@ This guide assumes you are starting with a template-generated instance of Hyrax.
 * Start the development environment servers:  
   `rails hydra:server`
   >This launches development instances of Solr, Fedora, and your web application server. You'll leave the servers running in this terminal window for the rest of this lesson. You can check back here to see output from the Rails server.
-* Open a **new** terminal window -- yes, a **second** one! -- then login to the VM and change to the `duke2018` directory  
+* Open a **new** terminal window -- yes, a **second** one! -- then login to the VM and change to the `berlin2018` directory  
   `# in a new terminal window`  
   `vagrant ssh`  
-  `cd /vagrant/duke2018`  
+  `cd /vagrant/berlin2018`  
 * Create the default Admin Set (an administrative collection -- every work instance deposited must belong to one and only one Admin Set):  
   `rails hyrax:default_admin_set:create`
 
