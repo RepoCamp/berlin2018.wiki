@@ -16,16 +16,16 @@
 
 If you have changes in your current branch -- you can check on this via `git status` -- you'll want to save those before starting this lesson (which uses a separate branch):
 
- * `git checkout -b wip_lesson_6_start`
+ * `git checkout -b wip_views_start`
  * `git add .`
  * `git commit -m 'checkpoint before beginning second metadata lesson'`
 
 ### Check out working branch
 
-`git checkout lesson_6_start.2`
+`git checkout add_a_metadata_field`
 
 > NOTE: If you make experimental changes and want to get back to the minimal code state necessary to run this lesson, you can check the starting code out again using:  
-`git checkout lesson_6_start`
+`git checkout add_a_metadata_field`
 
 ## Add the field to the show view
 
