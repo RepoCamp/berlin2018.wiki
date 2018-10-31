@@ -17,7 +17,7 @@ This guide assumes you are starting with a template-generated instance of Hyrax.
   ```
    git clone https://github.com/RepoCamp/berlin2018.git
    cd berlin2018
-   git checkout test_setup
+   git checkout ci_setup
   ```
 * Update dependencies:  
   `bundle install`
