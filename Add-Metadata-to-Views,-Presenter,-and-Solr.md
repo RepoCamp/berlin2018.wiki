@@ -172,12 +172,6 @@ In order to use our custom presenter, our Image class has to know about it. Norm
 
 ----
 
-### Check out working branch
-
-`git checkout lesson_6_mid`
-
-> NOTE: If you make experimental changes and want to get back to the minimal code state necessary to run this lesson, you can check the starting code out again using:  
-`git checkout lesson_6_mid`
 ### Add a field to view partial and solr
 
 #### Add your field to the solr index
