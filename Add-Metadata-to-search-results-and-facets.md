@@ -14,16 +14,16 @@
 
 If you have changes in your current branch -- you can check on this via `git status` -- you'll want to save those before starting this lesson (which uses a separate branch):
 
- * `git checkout -b wip_lesson_7_start`
+ * `git checkout -b your_branch_name`
  * `git add .`
- * `git commit -m 'checkpoint before beginning third metadata lesson'`
+ * `git commit -m 'checkpoint before beginning search results and facets'`
 
 ### Check out working branch
 
-`git checkout lesson_7_start`
+`git checkout add_to_views`
 
 > NOTE: If you make experimental changes and want to get back to the minimal code state necessary to run this lesson, you can check the starting code out again using:  
-`git checkout lesson_7_start`
+`git checkout add_to_views`
 
 ## Add field to search results
 
