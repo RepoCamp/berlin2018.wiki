@@ -121,7 +121,7 @@ This time, we're not just going to look for whether our `year` field shows up in
   ```
   3. Run your test suite again and it should pass.
 
-**Note:** You can see [the changes we made in this section on github](https://github.com/RepoCamp/ohsu2018/commit/48ba408ff5e7669fd5c213b72617ab2667d266ee).
+**Note:** You can see [the changes we made in this section on github](https://github.com/RepoCamp/berlin2018/compare/add_to_views...search_results_and_facets).
 
 ### Pair exercise
 
