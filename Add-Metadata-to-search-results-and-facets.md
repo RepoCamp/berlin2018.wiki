@@ -126,3 +126,5 @@ This time, we're not just going to look for whether our `year` field shows up in
 ### Pair exercise
 
 We made one field into a facet. Choose either extent or references and add a second metadata field. Or, define your own metadata field, as long as you pick something that can be a simple string.
+
+When you're done, run your application in development mode. Add a work using your new fields, and see how they appear in the user interface.
