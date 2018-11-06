@@ -106,6 +106,7 @@ Also see: [https://github.com/no-reply/sufia-profile/blob/master/profile.md](htt
     * What changes in **Fedora**
 
 1. Create an empty Collection using the **User Interface**
+    run in a console (vagrant@camper:/vagrant/berlin2018$) `rails hyrax:default_collection_types:create`
     * Verify that `Collection.count` has changed in the rails console
     * What does the collection look like in **Code**?
     * What does the collection look like in **Fedora**?
