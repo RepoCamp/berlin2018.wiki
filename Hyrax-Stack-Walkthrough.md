@@ -122,7 +122,9 @@ Also see: [https://github.com/no-reply/sufia-profile/blob/master/profile.md](htt
     * What does the Work look like in **Solr**?
 
 1. Attach an image to a Work using the UI.  Then look at FileSets (`i.file_sets`) and Files (`i.files`) in the Rails console. Then try `i.file_sets.first.files` to see the files attached to the first file_set.
-    1. Find the original `file_name`
+
+1. Interact with a File object. You can get a File object like this: `file = i.file_sets.first.files.first`
+    1. Find the original `file_name` (`file.file_name`)
     1. Display the `width`, `height`, `color_space`, `profile_name`, `size`, `mime_type`, `fits_version`
     1. Inspect the content
     1. Show predicate mappings inherited from `Hydra::Works::Characterization::ImageSchema`
