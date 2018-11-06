@@ -106,7 +106,7 @@ Also see: [https://github.com/no-reply/sufia-profile/blob/master/profile.md](htt
     * What changes in **Fedora**
 
 1. Create an empty Collection using the **User Interface**   
-    * since this an out of the box hyrax you need to create a colletion type first   
+    * since this an out of the box hyrax you need to create a collection type first   
       * run in a console (vagrant@camper:/vagrant/berlin2018$)   
       `rails hyrax:default_collection_types:create`
     * Verify that `Collection.count` has changed in the rails console
