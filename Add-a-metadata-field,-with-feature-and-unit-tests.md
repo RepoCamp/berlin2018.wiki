@@ -27,7 +27,7 @@ If you have changes in your current branch -- you can check on this via `git sta
 
 ### Analyze a feature spec for adding a Work
 
-1. The Hyrax work generator creates a default feature test for each work type you create.  As part of the setup for this tutorial, we already [ran the generator to create an Image work type](https://github.com/RepoCamp/berlin2018/wiki/Building-from-Scratch#steps) (see Step 10).  This feature test can be found in [`spec/features/create_image_spec.rb`](/RepoCamp/berlin2018/blob/ci_setup/spec/features/create_image_spec.rb). We've copied the most relevant part below:  
+1. The Hyrax work generator creates a default feature test for each work type you create.  As part of the setup for this tutorial, we already [ran the generator to create an Image work type](https://github.com/RepoCamp/berlin2018/wiki/Building-from-Scratch#steps).  This feature test can be found in [`spec/features/create_image_spec.rb`](/RepoCamp/berlin2018/blob/ci_setup/spec/features/create_image_spec.rb). We've copied the most relevant part below:  
 
     ```rails
     scenario do
